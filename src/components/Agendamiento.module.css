@@ -1,0 +1,42 @@
+.agendar {
+  background-color: var(--white);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: 48px;
+  color: var(--text-color);
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: var(--text-light);
+}
+
+.bookingContainer {
+  width: 100%;
+  height: 800px;
+  background-color: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.iframe {
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 36px;
+  }
+  
+  .bookingContainer {
+    height: 1000px; /* More height on mobile for Setmore widget */
+  }
+}

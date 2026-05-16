@@ -1,0 +1,120 @@
+.ubicacion {
+  background-color: var(--secondary);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: 48px;
+  color: var(--text-color);
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: var(--text-light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.infoCard {
+  background-color: var(--white);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.infoCard h3 {
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.mapContainer, .videoPlaceholder {
+  margin-top: 20px;
+  width: 100%;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.mapContainer iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+}
+
+.mapButton {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 12px;
+  border-radius: 4px;
+  margin-top: 15px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.mapButton:hover {
+  background-color: var(--text-color);
+  transform: translateY(-2px);
+}
+
+.videoContainer {
+  margin-top: 20px;
+  width: 100%;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.videoContainer iframe {
+  display: block;
+}
+
+.photos h3 {
+  margin-bottom: 30px;
+  color: var(--primary);
+}
+
+.photoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.photoGrid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  transition: var(--transition);
+}
+
+.photoGrid img:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
